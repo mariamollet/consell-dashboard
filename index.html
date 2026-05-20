@@ -172,6 +172,13 @@
   .section-cinemes .chart-card h3::before { background: #f59e0b; }
   .section-cinemes .table-card h3::before { background: #f59e0b; }
 
+  /* PARTICIPACIÓ PARCIAL */
+  .kpi-total { font-size: 11px; color: #94a3b8; margin-top: 1px; margin-bottom: 3px; }
+  .part-badge { display:inline-block; font-size:10px; font-weight:700; background:#dbeafe; color:#1e40af; padding:2px 8px; border-radius:99px; margin-left:8px; vertical-align:middle; }
+  th.col-mine { background: #ecfdf5; color: #047857 !important; }
+  td.col-mine { background: rgba(16,185,129,0.06); font-weight:600; color:#047857 !important; }
+  .tr-total td.col-mine { background: rgba(16,185,129,0.12); color:#047857 !important; }
+
   @media (max-width: 900px) { .two-col, .charts-row { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -584,7 +591,7 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <div id="egara" class="section section-egara">
   <div class="page-header">
-    <div class="page-title">Espectacles Egara S.A. <span class="badge badge-cyan">Immobiliàri</span></div>
+    <div class="page-title">Espectacles Egara S.A. <span class="badge badge-cyan">Immobiliàri</span> <span class="part-badge">Participació 50%</span></div>
     <div class="page-sub">Primers Resultats Q1 2026 · Compte d'explotació 2025</div>
   </div>
 
@@ -595,23 +602,27 @@
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Total Ingressos Q1 2026</div>
-      <div class="kpi-value" style="color:#06b6d4">160,938 €</div>
-      <div class="kpi-delta delta-up">▲ +2.8% vs Q1 2025 (156.6K€)</div>
+      <div class="kpi-value" style="color:#06b6d4">80,469 €</div>
+      <div class="kpi-total">Societat: 160,938 €</div>
+      <div class="kpi-delta delta-up">▲ +2.8% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Arrendaments Q1 2026</div>
-      <div class="kpi-value" style="color:#0891b2">151,660 €</div>
-      <div class="kpi-delta delta-up">▲ +2.9% vs Q1 2025 (147.3K€)</div>
+      <div class="kpi-value" style="color:#0891b2">75,830 €</div>
+      <div class="kpi-total">Societat: 151,660 €</div>
+      <div class="kpi-delta delta-up">▲ +2.9% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">101,190 €</div>
-      <div class="kpi-delta delta-up">▲ +9% vs Q1 2025 (92.8K€)</div>
+      <div class="kpi-value" style="color:#059669">50,595 €</div>
+      <div class="kpi-total">Societat: 101,190 €</div>
+      <div class="kpi-delta delta-up">▲ +9% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Retrib. Admin. Q1 2026</div>
-      <div class="kpi-value" style="color:#dc2626">30,000 €</div>
-      <div class="kpi-delta delta-neu">Igual que Q1 2025 (sense canvi)</div>
+      <div class="kpi-value" style="color:#dc2626">15,000 €</div>
+      <div class="kpi-total">Societat: 30,000 €</div>
+      <div class="kpi-delta delta-neu">Igual que Q1 2025</div>
     </div>
   </div>
   <div class="chart-card" style="margin-bottom:20px">
@@ -626,28 +637,33 @@
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Total Ingressos</div>
-      <div class="kpi-value" style="color:#06b6d4">626,990 €</div>
-      <div class="kpi-delta delta-up">▲ +2.1% vs 2024 (614K€)</div>
+      <div class="kpi-value" style="color:#06b6d4">313,495 €</div>
+      <div class="kpi-total">Societat: 626,990 €</div>
+      <div class="kpi-delta delta-up">▲ +2.1% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Arrendaments</div>
-      <div class="kpi-value" style="color:#0891b2">589,877 €</div>
+      <div class="kpi-value" style="color:#0891b2">294,939 €</div>
+      <div class="kpi-total">Societat: 589,877 €</div>
       <div class="kpi-delta delta-up">▲ +2.3% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat Abans Impostos</div>
-      <div class="kpi-value" style="color:#059669">354,034 €</div>
-      <div class="kpi-delta delta-down">▼ -14.2% vs 2024 (412K€)</div>
+      <div class="kpi-value" style="color:#059669">177,017 €</div>
+      <div class="kpi-total">Societat: 354,034 €</div>
+      <div class="kpi-delta delta-down">▼ -14.2% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Total Costos</div>
-      <div class="kpi-value" style="color:#dc2626">272,956 €</div>
+      <div class="kpi-value" style="color:#dc2626">136,478 €</div>
+      <div class="kpi-total">Societat: 272,956 €</div>
       <div class="kpi-delta delta-down">▼ +35.4% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Retrib. Admin. 2025</div>
-      <div class="kpi-value" style="color:#dc2626">120,000 €</div>
-      <div class="kpi-delta delta-down">▼ +300% vs 2024 (30K€)</div>
+      <div class="kpi-value" style="color:#dc2626">60,000 €</div>
+      <div class="kpi-total">Societat: 120,000 €</div>
+      <div class="kpi-delta delta-down">▼ +300% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Marge Operatiu</div>
@@ -670,17 +686,17 @@
   <div class="table-card">
     <h3>Compte d'Explotació Detallat (€)</h3>
     <table>
-      <thead><tr><th>Concepte</th><th>2025</th><th>2024</th><th>Variació</th></tr></thead>
+      <thead><tr><th>Concepte</th><th>Societat 2025</th><th class="col-mine">Part meva (50%)</th><th>Societat 2024</th><th>Variació</th></tr></thead>
       <tbody>
-        <tr><td>Ingressos arrendaments</td><td>589,877</td><td>576,786</td><td class="pos">+2.3%</td></tr>
-        <tr><td>Altres ingressos (Padró i Cabot)</td><td>37,113</td><td>37,113</td><td class="neutral">0.0%</td></tr>
-        <tr class="tr-total"><td>TOTAL INGRESSOS</td><td>626,990</td><td>613,900</td><td class="pos">+2.1%</td></tr>
-        <tr><td>Gastos personal</td><td class="neg">-82,677</td><td class="neg">-71,252</td><td class="neg">+16.0%</td></tr>
-        <tr><td>Retribució admin.</td><td class="neg">-120,000</td><td class="neg">-30,000</td><td class="neg">+300%</td></tr>
-        <tr><td>Seguretat Social</td><td class="neg">-26,588</td><td class="neg">-21,715</td><td class="neg">+22.4%</td></tr>
-        <tr><td>Gastos explotació (altres)</td><td class="neg">-43,691</td><td class="neg">-78,609</td><td class="pos">-44.4%</td></tr>
-        <tr class="tr-total"><td>TOTAL COSTOS</td><td class="neg">-272,956</td><td class="neg">-201,575</td><td class="neg">+35.4%</td></tr>
-        <tr class="tr-total"><td>RESULTAT ABANS IMPOSTOS</td><td class="pos">354,034</td><td class="pos">412,325</td><td class="neg">-14.2%</td></tr>
+        <tr><td>Ingressos arrendaments</td><td>589,877</td><td class="col-mine">294,939</td><td>576,786</td><td class="pos">+2.3%</td></tr>
+        <tr><td>Altres ingressos (Padró i Cabot)</td><td>37,113</td><td class="col-mine">18,557</td><td>37,113</td><td class="neutral">0.0%</td></tr>
+        <tr class="tr-total"><td>TOTAL INGRESSOS</td><td>626,990</td><td class="col-mine">313,495</td><td>613,900</td><td class="pos">+2.1%</td></tr>
+        <tr><td>Gastos personal</td><td class="neg">-82,677</td><td class="col-mine neg">-41,339</td><td class="neg">-71,252</td><td class="neg">+16.0%</td></tr>
+        <tr><td>Retribució admin.</td><td class="neg">-120,000</td><td class="col-mine neg">-60,000</td><td class="neg">-30,000</td><td class="neg">+300%</td></tr>
+        <tr><td>Seguretat Social</td><td class="neg">-26,588</td><td class="col-mine neg">-13,294</td><td class="neg">-21,715</td><td class="neg">+22.4%</td></tr>
+        <tr><td>Gastos explotació (altres)</td><td class="neg">-43,691</td><td class="col-mine neg">-21,846</td><td class="neg">-78,609</td><td class="pos">-44.4%</td></tr>
+        <tr class="tr-total"><td>TOTAL COSTOS</td><td class="neg">-272,956</td><td class="col-mine neg">-136,478</td><td class="neg">-201,575</td><td class="neg">+35.4%</td></tr>
+        <tr class="tr-total"><td>RESULTAT ABANS IMPOSTOS</td><td class="pos">354,034</td><td class="col-mine pos">177,017</td><td class="pos">412,325</td><td class="neg">-14.2%</td></tr>
       </tbody>
     </table>
   </div>
@@ -691,7 +707,7 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <div id="dequitex" class="section section-dequitex">
   <div class="page-header">
-    <div class="page-title">Grup Dequitex <span class="badge badge-sky">Tèxtil Tècnic</span></div>
+    <div class="page-title">Grup Dequitex <span class="badge badge-sky">Tèxtil Tècnic</span> <span class="part-badge">Participació 50%</span></div>
     <div class="page-sub">Primers Resultats Q1 2026 · ECIMA SAU · Dyeing &amp; Finishing · Dequitex SL</div>
   </div>
 
@@ -702,8 +718,9 @@
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Vendes Netes ECIMA Q1 2026</div>
-      <div class="kpi-value" style="color:#0ea5e9">4.44 M€</div>
-      <div class="kpi-delta delta-down">▼ -4% vs Q1 2025 (4.62M€)</div>
+      <div class="kpi-value" style="color:#0ea5e9">2.22 M€</div>
+      <div class="kpi-total">Societat: 4.44 M€</div>
+      <div class="kpi-delta delta-down">▼ -4% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Marge Contribució Q1 2026</div>
@@ -712,22 +729,26 @@
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat ECIMA Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">438,646 €</div>
-      <div class="kpi-delta delta-up">▲ +6.4% vs Q1 2025 (412K€)</div>
+      <div class="kpi-value" style="color:#059669">219,323 €</div>
+      <div class="kpi-total">Societat: 438,646 €</div>
+      <div class="kpi-delta delta-up">▲ +6.4% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Vendes Netes Dyeing Q1 2026</div>
-      <div class="kpi-value" style="color:#06b6d4">1.54 M€</div>
-      <div class="kpi-delta delta-neu">≈ Q1 2025 (1.54M€)</div>
+      <div class="kpi-value" style="color:#06b6d4">0.77 M€</div>
+      <div class="kpi-total">Societat: 1.54 M€</div>
+      <div class="kpi-delta delta-neu">≈ Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Marge Contrib. ECIMA (€)</div>
-      <div class="kpi-value" style="color:#0284c7">1.91 M€</div>
-      <div class="kpi-delta delta-up">▲ +13.2% vs Q1 2025 (1.69M€)</div>
+      <div class="kpi-value" style="color:#0284c7">955K€</div>
+      <div class="kpi-total">Societat: 1.91 M€</div>
+      <div class="kpi-delta delta-up">▲ +13.2% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Creació de Valor Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">669,736 €</div>
+      <div class="kpi-value" style="color:#059669">334,868 €</div>
+      <div class="kpi-total">Societat: 669,736 €</div>
       <div class="kpi-delta delta-neu">EBITDA ajustat ECIMA</div>
     </div>
   </div>
@@ -743,13 +764,15 @@
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Vendes ECIMA 2025</div>
-      <div class="kpi-value" style="color:#0ea5e9">17.85 M€</div>
+      <div class="kpi-value" style="color:#0ea5e9">8.93 M€</div>
+      <div class="kpi-total">Societat: 17.85 M€</div>
       <div class="kpi-delta delta-up">▲ +7.3% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat Net ECIMA</div>
-      <div class="kpi-value" style="color:#059669">1,768,511 €</div>
-      <div class="kpi-delta delta-up">▲ +59% vs 2024 (1.11M€)</div>
+      <div class="kpi-value" style="color:#059669">884,256 €</div>
+      <div class="kpi-total">Societat: 1,768,511 €</div>
+      <div class="kpi-delta delta-up">▲ +59% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Marge Contribució ECIMA</div>
@@ -758,27 +781,32 @@
     </div>
     <div class="kpi">
       <div class="kpi-label">Vendes DYEING 2025</div>
-      <div class="kpi-value" style="color:#0ea5e9">5.86 M€</div>
+      <div class="kpi-value" style="color:#0ea5e9">2.93 M€</div>
+      <div class="kpi-total">Societat: 5.86 M€</div>
       <div class="kpi-delta delta-up">▲ +8.2% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat Net DYEING</div>
-      <div class="kpi-value" style="color:#d97706">227,891 €</div>
-      <div class="kpi-delta delta-down">▼ -42% vs 2024 (395K€)</div>
+      <div class="kpi-value" style="color:#d97706">113,946 €</div>
+      <div class="kpi-total">Societat: 227,891 €</div>
+      <div class="kpi-delta delta-down">▼ -42% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Patrimoni Net ECIMA</div>
-      <div class="kpi-value" style="color:#059669">10.55 M€</div>
+      <div class="kpi-value" style="color:#059669">5.28 M€</div>
+      <div class="kpi-total">Societat: 10.55 M€</div>
       <div class="kpi-delta delta-up">▲ +20% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Deute LP ECIMA</div>
-      <div class="kpi-value" style="color:#059669">2.25 M€</div>
+      <div class="kpi-value" style="color:#059669">1.13 M€</div>
+      <div class="kpi-total">Societat: 2.25 M€</div>
       <div class="kpi-delta delta-up">▲ Baixant fort</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Tresoreria ECIMA</div>
-      <div class="kpi-value" style="color:#0ea5e9">880,209 €</div>
+      <div class="kpi-value" style="color:#0ea5e9">440,105 €</div>
+      <div class="kpi-total">Societat: 880,209 €</div>
       <div class="kpi-delta delta-neu">Posició còmoda</div>
     </div>
   </div>
@@ -803,17 +831,17 @@
     <table>
       <thead><tr>
         <th>Concepte</th>
-        <th style="color:#0ea5e9">ECIMA 2024</th><th style="color:#0ea5e9">ECIMA 2025</th>
-        <th style="color:#06b6d4">DYEING 2024</th><th style="color:#06b6d4">DYEING 2025</th>
+        <th style="color:#0ea5e9">ECIMA 2025</th><th class="col-mine">ECIMA 50%</th>
+        <th style="color:#06b6d4">DYEING 2025</th><th class="col-mine">DYEING 50%</th>
       </tr></thead>
       <tbody>
-        <tr><td>Vendes</td><td>16,632,689</td><td class="pos">17,851,625</td><td>5,414,062</td><td class="pos">5,856,857</td></tr>
-        <tr><td>Marge Contribució</td><td>6,080,415</td><td class="pos">6,831,662</td><td>3,182,697</td><td class="pos">3,518,777</td></tr>
-        <tr><td>% Marge</td><td>36.6%</td><td class="pos">38.3%</td><td>58.8%</td><td class="pos">60.1%</td></tr>
-        <tr><td>Gastos Fijos</td><td class="neg">-4,158,029</td><td class="neg">-4,297,230</td><td class="neg">-2,828,110</td><td class="neg">-2,963,088</td></tr>
-        <tr><td>Gastos Financers</td><td class="neg">-209,762</td><td class="pos">-168,392</td><td class="neg">-17,557</td><td class="pos">-9,889</td></tr>
-        <tr><td>Amortitzacions</td><td class="neg">-348,162</td><td class="neg">-422,927</td><td class="neg">-279,782</td><td class="neg">-314,638</td></tr>
-        <tr class="tr-total"><td>RESULTAT NET</td><td class="pos">1,109,741</td><td class="pos">1,768,511</td><td class="pos">394,987</td><td class="pos">227,891</td></tr>
+        <tr><td>Vendes</td><td>17,851,625</td><td class="col-mine">8,925,813</td><td>5,856,857</td><td class="col-mine">2,928,429</td></tr>
+        <tr><td>Marge Contribució</td><td>6,831,662</td><td class="col-mine">3,415,831</td><td>3,518,777</td><td class="col-mine">1,759,389</td></tr>
+        <tr><td>% Marge</td><td>38.3%</td><td class="col-mine">38.3%</td><td>60.1%</td><td class="col-mine">60.1%</td></tr>
+        <tr><td>Gastos Fijos</td><td class="neg">-4,297,230</td><td class="col-mine neg">-2,148,615</td><td class="neg">-2,963,088</td><td class="col-mine neg">-1,481,544</td></tr>
+        <tr><td>Gastos Financers</td><td class="neg">-168,392</td><td class="col-mine neg">-84,196</td><td class="neg">-9,889</td><td class="col-mine neg">-4,945</td></tr>
+        <tr><td>Amortitzacions</td><td class="neg">-422,927</td><td class="col-mine neg">-211,464</td><td class="neg">-314,638</td><td class="col-mine neg">-157,319</td></tr>
+        <tr class="tr-total"><td>RESULTAT NET</td><td class="pos">1,768,511</td><td class="col-mine pos">884,256</td><td class="pos">227,891</td><td class="col-mine pos">113,946</td></tr>
       </tbody>
     </table>
   </div>
@@ -821,15 +849,15 @@
   <div class="table-card">
     <h3>Balanç de Situació al 31-12-2025 (€)</h3>
     <table>
-      <thead><tr><th>Partida</th><th style="color:#0ea5e9">ECIMA</th><th style="color:#06b6d4">Dyeing</th><th style="color:#7c3aed">Dequitex SL</th></tr></thead>
+      <thead><tr><th>Partida</th><th style="color:#0ea5e9">ECIMA</th><th style="color:#06b6d4">Dyeing</th><th style="color:#7c3aed">Dequitex SL</th><th class="col-mine">Part meva (50%)</th></tr></thead>
       <tbody>
-        <tr><td>Actiu No Corrent</td><td>6,673,537</td><td>1,820,222</td><td>9,248,602</td></tr>
-        <tr><td>Actiu Corrent</td><td>9,097,022</td><td>517,648</td><td>316,853</td></tr>
-        <tr class="tr-total"><td>TOTAL ACTIU</td><td>15,770,559</td><td>2,337,871</td><td>9,565,455</td></tr>
-        <tr><td>Patrimoni Net</td><td class="pos">10,554,181</td><td class="pos">1,020,673</td><td class="pos">9,284,458</td></tr>
-        <tr><td>Passiu No Corrent</td><td>2,245,602</td><td>680,687</td><td>20,915</td></tr>
-        <tr><td>Passiu Corrent</td><td>2,970,776</td><td>636,511</td><td>260,082</td></tr>
-        <tr class="tr-total"><td>TOTAL PASSIU + PN</td><td>15,770,559</td><td>2,337,871</td><td>9,565,455</td></tr>
+        <tr><td>Actiu No Corrent</td><td>6,673,537</td><td>1,820,222</td><td>9,248,602</td><td class="col-mine">8,871,181</td></tr>
+        <tr><td>Actiu Corrent</td><td>9,097,022</td><td>517,648</td><td>316,853</td><td class="col-mine">4,965,762</td></tr>
+        <tr class="tr-total"><td>TOTAL ACTIU</td><td>15,770,559</td><td>2,337,871</td><td>9,565,455</td><td class="col-mine">13,836,943</td></tr>
+        <tr><td>Patrimoni Net</td><td class="pos">10,554,181</td><td class="pos">1,020,673</td><td class="pos">9,284,458</td><td class="col-mine pos">10,429,656</td></tr>
+        <tr><td>Passiu No Corrent</td><td>2,245,602</td><td>680,687</td><td>20,915</td><td class="col-mine">1,473,602</td></tr>
+        <tr><td>Passiu Corrent</td><td>2,970,776</td><td>636,511</td><td>260,082</td><td class="col-mine">1,933,685</td></tr>
+        <tr class="tr-total"><td>TOTAL PASSIU + PN</td><td>15,770,559</td><td>2,337,871</td><td>9,565,455</td><td class="col-mine">13,836,943</td></tr>
       </tbody>
     </table>
   </div>
@@ -1149,44 +1177,50 @@
 ═══════════════════════════════════════════════════════════════════ -->
 <div id="vialaietana" class="section section-vialaietana">
   <div class="page-header">
-    <div class="page-title">Grup Via Laietana <span class="badge badge-rose">Lleure / Joc</span></div>
+    <div class="page-title">Grup Via Laietana <span class="badge badge-rose">Lleure / Joc</span> <span class="part-badge">Participació 26.24%</span></div>
     <div class="page-sub">Primers Resultats Q1 2026 · Control Pressupostari 2025</div>
   </div>
 
   <div class="q1-banner">
     <h4><span class="q1-badge">Q1 2026</span>Primers Resultats — Gener–Març 2026</h4>
-    <p>Grup: 1.43M€ resultat net (32% del ppto. anual de 4.5M€ — lleugerament per sobre del ritme) · Associades: 460K€ (+17% vs ritme ppto.)</p>
+    <p>Part teva (26.24%): 374K€ Grup + 121K€ Associades · Grup total: 1.43M€ (32% del ppto. anual) · Associades total: 460K€ (41% ppto.)</p>
   </div>
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Total Grup Q1 2026</div>
-      <div class="kpi-value" style="color:#ec4899">1,425,602 €</div>
+      <div class="kpi-value" style="color:#ec4899">374,078 €</div>
+      <div class="kpi-total">Societat: 1,425,602 €</div>
       <div class="kpi-delta delta-up">▲ 32% del ppto. anual (en ruta)</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Total Associades Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">459,606 €</div>
+      <div class="kpi-value" style="color:#059669">120,641 €</div>
+      <div class="kpi-total">Societat: 459,606 €</div>
       <div class="kpi-delta delta-up">▲ 41% del ppto. anual (superant)</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">C.E.J.A. — Millor Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">570,125 €</div>
-      <div class="kpi-delta delta-up">▲ 24% del ppto. anual (2.35M€)</div>
+      <div class="kpi-value" style="color:#059669">149,601 €</div>
+      <div class="kpi-total">Societat: 570,125 €</div>
+      <div class="kpi-delta delta-up">▲ 24% del ppto. anual</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Exp. Via Laietana Q1 2026</div>
-      <div class="kpi-value" style="color:#f59e0b">469,727 €</div>
-      <div class="kpi-delta delta-up">▲ 49% del ppto. anual (inc. divid.)</div>
+      <div class="kpi-value" style="color:#f59e0b">123,237 €</div>
+      <div class="kpi-total">Societat: 469,727 €</div>
+      <div class="kpi-delta delta-up">▲ 49% del ppto. anual</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Valenbin Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">174,954 €</div>
-      <div class="kpi-delta delta-up">▲ 31% del ppto. anual (558K€)</div>
+      <div class="kpi-value" style="color:#059669">45,912 €</div>
+      <div class="kpi-total">Societat: 174,954 €</div>
+      <div class="kpi-delta delta-up">▲ 31% del ppto. anual</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Cinco Quince Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">130,802 €</div>
-      <div class="kpi-delta delta-up">▲ 39% del ppto. anual (334K€)</div>
+      <div class="kpi-value" style="color:#059669">34,322 €</div>
+      <div class="kpi-total">Societat: 130,802 €</div>
+      <div class="kpi-delta delta-up">▲ 39% del ppto. anual</div>
     </div>
   </div>
   <div class="charts-row" style="margin-bottom:20px">
@@ -1203,56 +1237,63 @@
   <div class="table-card">
     <h3>Empreses del Grup — Resultat Net Q1 2026 vs Pressupost Anual (€)</h3>
     <table>
-      <thead><tr><th>Empresa</th><th>Q1 Real 2026</th><th>Ppto. Anual 2026</th><th>% Assolit</th><th>Ritme vs Ppto.</th></tr></thead>
+      <thead><tr><th>Empresa</th><th>Q1 Real 2026</th><th class="col-mine">Part meva (26.24%)</th><th>Ppto. Anual 2026</th><th>% Assolit</th><th>Ritme vs Ppto.</th></tr></thead>
       <tbody>
-        <tr><td>Exp. Via Laietana</td><td class="pos">469,727</td><td>952,853</td><td class="pos">49.3%</td><td><span class="pill pill-green">●&nbsp;Supera</span></td></tr>
-        <tr><td>Cinco Quince S.A.</td><td class="pos">130,802</td><td>334,198</td><td class="pos">39.1%</td><td><span class="pill pill-green">●&nbsp;Supera</span></td></tr>
-        <tr><td>C.E.J.A. S.L.</td><td class="pos">570,125</td><td>2,352,538</td><td class="neutral">24.2%</td><td><span class="pill pill-blue">●&nbsp;En ruta</span></td></tr>
-        <tr><td>Valenbin S.L.</td><td class="pos">174,954</td><td>557,795</td><td class="pos">31.4%</td><td><span class="pill pill-green">●&nbsp;Supera</span></td></tr>
-        <tr><td>Jayde S.A.</td><td class="pos">79,994</td><td>306,529</td><td class="neutral">26.1%</td><td><span class="pill pill-blue">●&nbsp;En ruta</span></td></tr>
-        <tr class="tr-total"><td>TOTAL GRUP</td><td class="pos">1,425,602</td><td>4,503,913</td><td class="pos">31.7%</td><td><span class="pill pill-green">●&nbsp;Per sobre</span></td></tr>
+        <tr><td>Exp. Via Laietana</td><td class="pos">469,727</td><td class="col-mine pos">123,237</td><td>952,853</td><td class="pos">49.3%</td><td><span class="pill pill-green">●&nbsp;Supera</span></td></tr>
+        <tr><td>Cinco Quince S.A.</td><td class="pos">130,802</td><td class="col-mine pos">34,322</td><td>334,198</td><td class="pos">39.1%</td><td><span class="pill pill-green">●&nbsp;Supera</span></td></tr>
+        <tr><td>C.E.J.A. S.L.</td><td class="pos">570,125</td><td class="col-mine pos">149,601</td><td>2,352,538</td><td class="neutral">24.2%</td><td><span class="pill pill-blue">●&nbsp;En ruta</span></td></tr>
+        <tr><td>Valenbin S.L.</td><td class="pos">174,954</td><td class="col-mine pos">45,912</td><td>557,795</td><td class="pos">31.4%</td><td><span class="pill pill-green">●&nbsp;Supera</span></td></tr>
+        <tr><td>Jayde S.A.</td><td class="pos">79,994</td><td class="col-mine pos">20,990</td><td>306,529</td><td class="neutral">26.1%</td><td><span class="pill pill-blue">●&nbsp;En ruta</span></td></tr>
+        <tr class="tr-total"><td>TOTAL GRUP</td><td class="pos">1,425,602</td><td class="col-mine pos">374,078</td><td>4,503,913</td><td class="pos">31.7%</td><td><span class="pill pill-green">●&nbsp;Per sobre</span></td></tr>
       </tbody>
     </table>
   </div>
 
   <div class="annual-banner">
     <h4><span class="annual-badge">Anual 2025</span>Control Pressupostari 2025 — Empreses del Grup i Associades</h4>
-    <p>Resultat grup 4.45M€ (+23% vs ppto.) · C.E.J.A. destaca amb +45% · Associades +19% vs ppto.</p>
+    <p>Part teva: 1.17M€ Grup + 319K€ Associades · Total Grup: 4.45M€ (+23% ppto.) · Total Associades: 1.22M€ (+19% ppto.)</p>
   </div>
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">Facturació Consolidada</div>
-      <div class="kpi-value" style="color:#ec4899">48.95 M€</div>
-      <div class="kpi-delta delta-up">▲ +2.2% vs 2024 (47.9M€)</div>
+      <div class="kpi-value" style="color:#ec4899">12.85 M€</div>
+      <div class="kpi-total">Societat: 48.95 M€</div>
+      <div class="kpi-delta delta-up">▲ +2.2% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat Net Grup</div>
-      <div class="kpi-value" style="color:#059669">4,450,305 €</div>
+      <div class="kpi-value" style="color:#059669">1,167,760 €</div>
+      <div class="kpi-total">Societat: 4,450,305 €</div>
       <div class="kpi-delta delta-up">▲ +23% vs pressupost</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Resultat Net Associades</div>
-      <div class="kpi-value" style="color:#059669">1,216,946 €</div>
+      <div class="kpi-value" style="color:#059669">319,327 €</div>
+      <div class="kpi-total">Societat: 1,216,946 €</div>
       <div class="kpi-delta delta-up">▲ +19% vs pressupost</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Cash Flow Total Grup</div>
-      <div class="kpi-value" style="color:#059669">4,979,969 €</div>
+      <div class="kpi-value" style="color:#059669">1,307,131 €</div>
+      <div class="kpi-total">Societat: 4,979,969 €</div>
       <div class="kpi-delta delta-up">▲ +22% vs pressupost</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">C.E.J.A. — Millor Empresa</div>
-      <div class="kpi-value" style="color:#059669">2,314,244 €</div>
+      <div class="kpi-value" style="color:#059669">607,177 €</div>
+      <div class="kpi-total">Societat: 2,314,244 €</div>
       <div class="kpi-delta delta-up">▲ +45% vs pressupost</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Via Laietana — Per sota</div>
-      <div class="kpi-value" style="color:#d97706">654,446 €</div>
+      <div class="kpi-value" style="color:#d97706">171,747 €</div>
+      <div class="kpi-total">Societat: 654,446 €</div>
       <div class="kpi-delta delta-down">▼ -18.5% vs pressupost</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Patrimoni Net Consolidat</div>
-      <div class="kpi-value" style="color:#059669">22.10 M€</div>
+      <div class="kpi-value" style="color:#059669">5.80 M€</div>
+      <div class="kpi-total">Societat: 22.10 M€</div>
       <div class="kpi-delta delta-up">▲ +12.5% vs 2024</div>
     </div>
     <div class="kpi">
@@ -1285,29 +1326,29 @@
     <div class="table-card">
       <h3>Empreses del Grup — Resultat Net 2025 (€)</h3>
       <table>
-        <thead><tr><th>Empresa</th><th>Real 2025</th><th>Pressupost</th><th>Desviació</th></tr></thead>
+        <thead><tr><th>Empresa</th><th>Real 2025</th><th class="col-mine">Part meva (26.24%)</th><th>Pressupost</th><th>Desviació</th></tr></thead>
         <tbody>
-          <tr><td>Exp. Via Laietana</td><td class="pos">654,446</td><td>802,806</td><td class="neg">-18.5%</td></tr>
-          <tr><td>Cinco Quince S.A.</td><td class="pos">431,641</td><td>344,972</td><td class="pos">+25.1%</td></tr>
-          <tr><td>C.E.J.A. S.L.</td><td class="pos">2,314,244</td><td>1,594,408</td><td class="pos">+45.1%</td></tr>
-          <tr><td>Valenbin S.L.</td><td class="pos">706,690</td><td>543,083</td><td class="pos">+30.1%</td></tr>
-          <tr><td>Jayde S.A.</td><td class="pos">343,284</td><td>333,248</td><td class="pos">+3.0%</td></tr>
-          <tr class="tr-total"><td>TOTAL GRUP</td><td class="pos">4,450,305</td><td>3,618,517</td><td class="pos">+23.0%</td></tr>
+          <tr><td>Exp. Via Laietana</td><td class="pos">654,446</td><td class="col-mine pos">171,747</td><td>802,806</td><td class="neg">-18.5%</td></tr>
+          <tr><td>Cinco Quince S.A.</td><td class="pos">431,641</td><td class="col-mine pos">113,262</td><td>344,972</td><td class="pos">+25.1%</td></tr>
+          <tr><td>C.E.J.A. S.L.</td><td class="pos">2,314,244</td><td class="col-mine pos">607,177</td><td>1,594,408</td><td class="pos">+45.1%</td></tr>
+          <tr><td>Valenbin S.L.</td><td class="pos">706,690</td><td class="col-mine pos">185,435</td><td>543,083</td><td class="pos">+30.1%</td></tr>
+          <tr><td>Jayde S.A.</td><td class="pos">343,284</td><td class="col-mine pos">90,077</td><td>333,248</td><td class="pos">+3.0%</td></tr>
+          <tr class="tr-total"><td>TOTAL GRUP</td><td class="pos">4,450,305</td><td class="col-mine pos">1,167,760</td><td>3,618,517</td><td class="pos">+23.0%</td></tr>
         </tbody>
       </table>
     </div>
     <div class="table-card">
       <h3>Empreses Associades — Resultat Net 2025 (€)</h3>
       <table>
-        <thead><tr><th>Empresa</th><th>Real 2025</th><th>Pressupost</th><th>Desviació</th></tr></thead>
+        <thead><tr><th>Empresa</th><th>Real 2025</th><th class="col-mine">Part meva (26.24%)</th><th>Pressupost</th><th>Desviació</th></tr></thead>
         <tbody>
-          <tr><td>Sorca</td><td class="pos">31,661</td><td>49,084</td><td class="neg">-35.5%</td></tr>
-          <tr><td>Servimar Pineda</td><td class="pos">294,621</td><td>214,227</td><td class="pos">+37.5%</td></tr>
-          <tr><td>Servimar Badalona</td><td class="pos">68,730</td><td>40,647</td><td class="pos">+69.1%</td></tr>
-          <tr><td>Servimar Borrell</td><td class="pos">78,778</td><td class="neg">-23,246</td><td class="pos">+439%</td></tr>
-          <tr><td>Imperial Bingos</td><td class="pos">772,577</td><td>797,392</td><td class="neg">-3.1%</td></tr>
-          <tr><td>New Parc Castellón</td><td class="neg">-29,420</td><td class="neg">-55,846</td><td class="pos">Millora</td></tr>
-          <tr class="tr-total"><td>TOTAL ASSOCIADES</td><td class="pos">1,216,946</td><td>1,022,257</td><td class="pos">+19.0%</td></tr>
+          <tr><td>Sorca</td><td class="pos">31,661</td><td class="col-mine pos">8,308</td><td>49,084</td><td class="neg">-35.5%</td></tr>
+          <tr><td>Servimar Pineda</td><td class="pos">294,621</td><td class="col-mine pos">77,339</td><td>214,227</td><td class="pos">+37.5%</td></tr>
+          <tr><td>Servimar Badalona</td><td class="pos">68,730</td><td class="col-mine pos">18,039</td><td>40,647</td><td class="pos">+69.1%</td></tr>
+          <tr><td>Servimar Borrell</td><td class="pos">78,778</td><td class="col-mine pos">20,673</td><td class="neg">-23,246</td><td class="pos">+439%</td></tr>
+          <tr><td>Imperial Bingos</td><td class="pos">772,577</td><td class="col-mine pos">202,740</td><td>797,392</td><td class="neg">-3.1%</td></tr>
+          <tr><td>New Parc Castellón</td><td class="neg">-29,420</td><td class="col-mine neg">-7,722</td><td class="neg">-55,846</td><td class="pos">Millora</td></tr>
+          <tr class="tr-total"><td>TOTAL ASSOCIADES</td><td class="pos">1,216,946</td><td class="col-mine pos">319,327</td><td>1,022,257</td><td class="pos">+19.0%</td></tr>
         </tbody>
       </table>
     </div>
@@ -1340,13 +1381,14 @@
     </div>
     <div class="kpi">
       <div class="kpi-label">Egara — Resultat Q1 2026</div>
-      <div class="kpi-value" style="color:#06b6d4">101,190 €</div>
-      <div class="kpi-delta delta-up">▲ +9% vs Q1 2025 (93K€)</div>
+      <div class="kpi-value" style="color:#06b6d4">50,595 €</div>
+      <div class="kpi-total">Societat: 101,190 €</div>
+      <div class="kpi-delta delta-up">▲ +9% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Total Sector Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">1,029,629 €</div>
-      <div class="kpi-delta delta-up">▲ +134% vs Q1 2025 (440K€)</div>
+      <div class="kpi-value" style="color:#059669">979,034 €</div>
+      <div class="kpi-delta delta-up">▲ Neil + Laimpa (100%) + Egara (50%)</div>
     </div>
   </div>
   <div class="two-col">
@@ -1377,25 +1419,26 @@
     </div>
     <div class="kpi">
       <div class="kpi-label">Egara — Resultat 2025</div>
-      <div class="kpi-value" style="color:#06b6d4">354,034 €</div>
-      <div class="kpi-delta delta-down">▼ -14% vs 2024 (412K€)</div>
+      <div class="kpi-value" style="color:#06b6d4">177,017 €</div>
+      <div class="kpi-total">Societat: 354,034 €</div>
+      <div class="kpi-delta delta-down">▼ -14% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Total Sector 2025</div>
-      <div class="kpi-value" style="color:#059669">2,049,235 €</div>
-      <div class="kpi-delta delta-up">▲ +4% vs 2024 (1.96M€)</div>
+      <div class="kpi-value" style="color:#059693">1,872,218 €</div>
+      <div class="kpi-delta delta-up">▲ Neil + Laimpa (100%) + Egara (50%)</div>
     </div>
   </div>
 
   <div class="table-card">
     <h3>Resum Comparatiu del Sector (€)</h3>
     <table>
-      <thead><tr><th>Empresa</th><th>Resultat 2024</th><th>Resultat 2025</th><th>Var. 2024→25</th><th>Q1 2025</th><th>Q1 2026</th><th>Var. Q1</th></tr></thead>
+      <thead><tr><th>Empresa</th><th>Resultat 2025</th><th class="col-mine">Part meva</th><th>Var. 2024→25</th><th>Q1 2026</th><th class="col-mine">Part meva Q1</th><th>Var. Q1</th></tr></thead>
       <tbody>
-        <tr><td>Neil S.L.</td><td>872,483</td><td class="neg">756,173</td><td class="neg">-13.3%</td><td>197,513</td><td class="pos">522,272</td><td class="pos">+164%</td></tr>
-        <tr><td>Laimpa S.L.</td><td>678,682</td><td class="pos">939,028</td><td class="pos">+38.4%</td><td>149,361</td><td class="pos">406,167</td><td class="pos">+172%</td></tr>
-        <tr><td>Esp. Egara S.A.</td><td>412,325</td><td class="neg">354,034</td><td class="neg">-14.2%</td><td>92,831</td><td class="pos">101,190</td><td class="pos">+9%</td></tr>
-        <tr class="tr-total"><td>TOTAL SECTOR</td><td>1,963,490</td><td class="pos">2,049,235</td><td class="pos">+4.4%</td><td>439,705</td><td class="pos">1,029,629</td><td class="pos">+134%</td></tr>
+        <tr><td>Neil S.L. <small style="color:#94a3b8">(100%)</small></td><td class="neg">756,173</td><td class="col-mine neg">756,173</td><td class="neg">-13.3%</td><td class="pos">522,272</td><td class="col-mine pos">522,272</td><td class="pos">+164%</td></tr>
+        <tr><td>Laimpa S.L. <small style="color:#94a3b8">(100%)</small></td><td class="pos">939,028</td><td class="col-mine pos">939,028</td><td class="pos">+38.4%</td><td class="pos">406,167</td><td class="col-mine pos">406,167</td><td class="pos">+172%</td></tr>
+        <tr><td>Esp. Egara S.A. <small style="color:#94a3b8">(50%)</small></td><td class="neg">354,034</td><td class="col-mine pos">177,017</td><td class="neg">-14.2%</td><td class="pos">101,190</td><td class="col-mine pos">50,595</td><td class="pos">+9%</td></tr>
+        <tr class="tr-total"><td>TOTAL PART MEVA</td><td>2,049,235</td><td class="col-mine pos">1,872,218</td><td class="pos">+4.4%</td><td>1,029,629</td><td class="col-mine pos">979,034</td><td class="pos">+134%</td></tr>
       </tbody>
     </table>
   </div>
@@ -1417,13 +1460,15 @@
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">ECIMA — Vendes Q1 2026</div>
-      <div class="kpi-value" style="color:#0ea5e9">4.44 M€</div>
-      <div class="kpi-delta delta-down">▼ -4% vs Q1 2025 (4.62M€)</div>
+      <div class="kpi-value" style="color:#0ea5e9">2.22 M€</div>
+      <div class="kpi-total">Societat: 4.44 M€</div>
+      <div class="kpi-delta delta-down">▼ -4% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">ECIMA — Resultat Q1 2026</div>
-      <div class="kpi-value" style="color:#059669">438,646 €</div>
-      <div class="kpi-delta delta-up">▲ +6.4% vs Q1 2025 (412K€)</div>
+      <div class="kpi-value" style="color:#059669">219,323 €</div>
+      <div class="kpi-total">Societat: 438,646 €</div>
+      <div class="kpi-delta delta-up">▲ +6.4% vs Q1 2025</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">ECIMA — Marge Q1 2026</div>
@@ -1431,12 +1476,12 @@
       <div class="kpi-delta delta-up">▲ +6.6 pp vs Q1 2025 (36.5%)</div>
     </div>
     <div class="kpi">
-      <div class="kpi-label">Veltex — Vendes Q1 2026</div>
+      <div class="kpi-label">Veltex — Vendes Q1 2026 <small style="color:#94a3b8">(100%)</small></div>
       <div class="kpi-value" style="color:#10b981">875,414 €</div>
-      <div class="kpi-delta delta-neu">≈ ppto. alt. 874K€ (+0.2%)</div>
+      <div class="kpi-delta delta-neu">≈ ppto. 874K€ (+0.2%)</div>
     </div>
     <div class="kpi">
-      <div class="kpi-label">Veltex — Resultat Q1 2026</div>
+      <div class="kpi-label">Veltex — Resultat Q1 2026 <small style="color:#94a3b8">(100%)</small></div>
       <div class="kpi-value" style="color:#059669">143,197 €</div>
       <div class="kpi-delta delta-neu">97% del pressupost (147K€)</div>
     </div>
@@ -1444,38 +1489,42 @@
 
   <div class="annual-banner">
     <h4><span class="annual-badge">Anual 2025</span>Resum Sector Tèxtil — Exercici 2025</h4>
-    <p>ECIMA excel·lent: +59% resultat · Dyeing a la baixa -42% · Veltex recuperació espectacular +307%</p>
+    <p>ECIMA excel·lent: +59% resultat · Dyeing a la baixa -42% · Veltex recuperació espectacular +307% · Dequitex al 50%, Veltex al 100%</p>
   </div>
   <div class="kpi-grid">
     <div class="kpi">
       <div class="kpi-label">ECIMA — Vendes 2025</div>
-      <div class="kpi-value" style="color:#0ea5e9">17.85 M€</div>
+      <div class="kpi-value" style="color:#0ea5e9">8.93 M€</div>
+      <div class="kpi-total">Societat: 17.85 M€</div>
       <div class="kpi-delta delta-up">▲ +7.3% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">ECIMA — Resultat 2025</div>
-      <div class="kpi-value" style="color:#059669">1,768,511 €</div>
-      <div class="kpi-delta delta-up">▲ +59% vs 2024 (1.11M€)</div>
+      <div class="kpi-value" style="color:#059669">884,256 €</div>
+      <div class="kpi-total">Societat: 1,768,511 €</div>
+      <div class="kpi-delta delta-up">▲ +59% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Dyeing — Vendes 2025</div>
-      <div class="kpi-value" style="color:#06b6d4">5.86 M€</div>
+      <div class="kpi-value" style="color:#06b6d4">2.93 M€</div>
+      <div class="kpi-total">Societat: 5.86 M€</div>
       <div class="kpi-delta delta-up">▲ +8.2% vs 2024</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Dyeing — Resultat 2025</div>
-      <div class="kpi-value" style="color:#d97706">227,891 €</div>
-      <div class="kpi-delta delta-down">▼ -42% vs 2024 (395K€)</div>
+      <div class="kpi-value" style="color:#d97706">113,946 €</div>
+      <div class="kpi-total">Societat: 227,891 €</div>
+      <div class="kpi-delta delta-down">▼ -42% vs 2024</div>
     </div>
     <div class="kpi">
-      <div class="kpi-label">Veltex — Vendes 2025</div>
+      <div class="kpi-label">Veltex — Vendes 2025 <small style="color:#94a3b8">(100%)</small></div>
       <div class="kpi-value" style="color:#10b981">3.77 M€</div>
       <div class="kpi-delta delta-up">▲ +16.1% vs 2024</div>
     </div>
     <div class="kpi">
-      <div class="kpi-label">Veltex — Resultat 2025</div>
+      <div class="kpi-label">Veltex — Resultat 2025 <small style="color:#94a3b8">(100%)</small></div>
       <div class="kpi-value" style="color:#059669">365,051 €</div>
-      <div class="kpi-delta delta-up">▲ +307% vs 2024 (90K€)</div>
+      <div class="kpi-delta delta-up">▲ +307% vs 2024</div>
     </div>
   </div>
 
@@ -1493,12 +1542,12 @@
   <div class="table-card">
     <h3>Resum Comparatiu Sector Tèxtil (€)</h3>
     <table>
-      <thead><tr><th>Empresa</th><th>Vendes 2024</th><th>Vendes 2025</th><th>Resultat 2024</th><th>Resultat 2025</th><th>Resultat Q1 2026</th></tr></thead>
+      <thead><tr><th>Empresa</th><th>Resultat 2025</th><th class="col-mine">Part meva</th><th>Resultat Q1 2026</th><th class="col-mine">Part meva Q1</th></tr></thead>
       <tbody>
-        <tr><td>ECIMA (Dequitex)</td><td>16,632,689</td><td class="pos">17,851,625</td><td>1,109,741</td><td class="pos">1,768,511</td><td class="pos">438,646</td></tr>
-        <tr><td>Dyeing (Dequitex)</td><td>5,414,062</td><td class="pos">5,856,857</td><td>394,987</td><td class="neg">227,891</td><td class="neutral">—</td></tr>
-        <tr><td>Veltex S.A.</td><td>3,245,158</td><td class="pos">3,768,014</td><td>89,777</td><td class="pos">365,051</td><td class="pos">143,197</td></tr>
-        <tr class="tr-total"><td>TOTAL SECTOR</td><td>25,291,909</td><td class="pos">27,476,496</td><td>1,594,505</td><td class="pos">2,361,453</td><td class="pos">581,843</td></tr>
+        <tr><td>ECIMA (Dequitex) <small style="color:#94a3b8">(50%)</small></td><td class="pos">1,768,511</td><td class="col-mine pos">884,256</td><td class="pos">438,646</td><td class="col-mine pos">219,323</td></tr>
+        <tr><td>Dyeing (Dequitex) <small style="color:#94a3b8">(50%)</small></td><td class="neg">227,891</td><td class="col-mine pos">113,946</td><td class="neutral">—</td><td class="col-mine neutral">—</td></tr>
+        <tr><td>Veltex S.A. <small style="color:#94a3b8">(100%)</small></td><td class="pos">365,051</td><td class="col-mine pos">365,051</td><td class="pos">143,197</td><td class="col-mine pos">143,197</td></tr>
+        <tr class="tr-total"><td>TOTAL PART MEVA</td><td class="pos">2,361,453</td><td class="col-mine pos">1,363,253</td><td class="pos">581,843</td><td class="col-mine pos">362,520</td></tr>
       </tbody>
     </table>
   </div>
